@@ -1,0 +1,6 @@
+{
+  "name": "node-gateway",
+  "version": "1.0.0",
+  "description": "TEST FIXTURE: intentionally vulnerable dependencies. DO NOT MERGE.",
+  "dependencies": { "express": "4.16.0", "jsonwebtoken": "8.5.1", "lodash": "4.17.11", "node-serialize": "0.0.4" }
+}
